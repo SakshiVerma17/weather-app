@@ -1,16 +1,64 @@
-# React + Vite
+# 🌦️ Weather Dashboard App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📌 Overview
 
-Currently, two official plugins are available:
+A responsive weather dashboard built using ReactJS and Open-Meteo API providing real-time and historical weather insights.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ⚙️ Features
 
-## React Compiler
+### 🌍 Current Weather
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* Temperature (Min, Max, Current)
+* Humidity, Precipitation, Visibility
+* Wind Speed
+* Sunrise & Sunset (IST)
+* Air Quality (AQI, PM10, PM2.5, CO, NO2, SO2)
 
-## Expanding the ESLint configuration
+### 📊 Hourly Charts
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* Temperature (°C / °F toggle)
+* Humidity
+* Precipitation
+* Visibility
+* Wind Speed
+* Air Quality metrics
+
+### 📈 Advanced Features
+
+* 🔍 City Search
+* 📍 GPS Location Detection
+* 🌗 Dynamic Day/Night Background
+* 🌤️ Weather Icons + Animation
+* 📱 Fully Responsive UI
+* 🔎 Drag-to-Zoom Charts
+
+### 📅 Historical Data
+
+* Date range selection (up to 2 years)
+* Temperature trends (Min, Max, Mean)
+* Wind & Air Quality trends
+
+## 🛠 Tech Stack
+
+* ReactJS
+* Recharts
+* Open-Meteo API
+
+## ⚡ Performance
+
+Optimized API calls and rendering.
+
+## 📦 Installation
+
+```bash
+npm install
+npm start
+```
+
+## 📎 API Used
+
+https://open-meteo.com
+
+## 👨‍💻 Author
+
+Sakshi Verma
